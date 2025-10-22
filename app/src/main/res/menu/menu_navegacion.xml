@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_tareas_activas"
+        android:title="✨ Tareas Activas"
+        android:icon="@android:drawable/ic_menu_agenda"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_checklist"
+        android:title="📝lista de pendientes"
+        android:icon="@android:drawable/ic_menu_month"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_finalizadas"
+        android:title=" ✅ Tareas Finalizadas"
+        android:icon="@android:drawable/ic_menu_revert"
+        app:showAsAction="never" />
+
+</menu>
