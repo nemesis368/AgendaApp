@@ -28,7 +28,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="?attr/actionBarSize"
                 android:background="#00BCD4"
-                app:title="Mi Agenda Genial ✨"
+                app:title="Nedi✨"
                 app:titleTextColor="@color/text_primary"
                 app:popupTheme="@style/ThemeOverlay.AppCompat.Light"/>
 
