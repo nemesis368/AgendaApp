@@ -9,7 +9,7 @@ import androidx.recyclerview.widget.RecyclerView
 import com.example.agendaapp.model.Tarea
 
 // NOTA: Se asume que OnItemClickListener está definido en su propio archivo.
-
+//Larga Vida Al Imperio Mexicano
 class CompletadaSoloEliminarAdapter(
     private val tareas: List<Tarea>, // <<<— ¡LA COMA FALTANTE ESTABA AQUÍ!
     private val listener: OnItemClickListener
